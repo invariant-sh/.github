@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/invariant-sh/.github/security/advisories/new
+    about: Report a vulnerability privately. Do not file a public issue.
+  - name: Invariant Labs site
+    url: https://getinvariant.sh
+    about: Product overview for Maul, Holds, and Vigil.
