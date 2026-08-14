@@ -35,8 +35,8 @@ Agent  →  Maul (chaos)  →  Holds (eval)  →  Vigil (policy)
 ## Install
 
 ```bash
-# Maul — Rust proxy
-cargo install --git https://github.com/invariant-sh/maul.git --tag v0.1.0
+# Maul — Rust proxy (current published tag)
+cargo install --git https://github.com/invariant-sh/maul.git --tag v0.1.0-alpha.1
 
 # Holds — Python eval harness
 git clone https://github.com/invariant-sh/holds.git && cd holds && uv sync
@@ -46,3 +46,9 @@ git clone https://github.com/invariant-sh/vigil.git && cd vigil && uv sync
 ```
 
 Apache-2.0. Local and air-gapped workflows are a product principle, not an afterthought.
+
+## Community
+
+- [Code of Conduct](../CODE_OF_CONDUCT.md)
+- [Contributing](../CONTRIBUTING.md)
+- [Security policy](../SECURITY.md)
